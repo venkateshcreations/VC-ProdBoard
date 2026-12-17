@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VC-ProdBoard — Offline-First &amp; LAN-Enabled Product Management for Windows</title>
+  <meta
+    name="description"
+    content="VC-ProdBoard is a 100% offline-first, LAN/Intranet-enabled Windows desktop product management and product intelligence platform built with Electron, React, TypeScript, and SQLite."
+  />
+  <link rel="icon" type="image/png" href="assets/icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-grid">
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <img src="assets/icon.png" alt="VC-ProdBoard Icon" />
+        <span>VC-ProdBoard</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#showcase">Live Showcase</a>
+        <a href="#snaps">Product Snaps</a>
+        <a href="#components">22 Modules</a>
+        <a href="#architecture">LAN &amp; Offline</a>
+        <a href="#contact">Creator &amp; Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="https://github.com/venkateshcreations/VC-ProdBoard" target="_blank" rel="noopener" class="btn btn-outline btn-sm">GitHub</a>
+        <a href="#contact" class="btn btn-primary btn-sm">Contact Designer</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="top" class="hero">
+    <div class="container">
+      <div class="pill">
+        <span class="pill-dot"></span>
+        Windows Desktop v1.0.0 · 100% Offline SQLite + Office LAN/Intranet Sync
+      </div>
+      <h1>
+        Enterprise Product Intelligence.<br />
+        <span>Zero Cloud Dependency.</span>
+      </h1>
+      <p class="lead">
+        VC-ProdBoard unifies Customer Insights, Discovery, RICE &amp; Weighted Prioritization, OKRs,
+        Interactive Roadmaps, PRDs, Releases, and Office LAN Multi-User Collaboration inside a fast,
+        native-installable Windows desktop application.
+      </p>
+      <div class="hero-cta">
+        <a href="#showcase" class="btn btn-primary">Explore Interactive Screenshots</a>
+        <a href="#architecture" class="btn btn-outline">How Offline &amp; LAN Mode Work</a>
+      </div>
+      <div class="hero-badges">
+        <span>✓ Electron + React + TypeScript</span>
+        <span>✓ Local SQLite (better-sqlite3)</span>
+        <span>✓ Encrypted Office LAN (HTTPS / WSS)</span>
+        <span>✓ Zero External APIs or Telemetry</span>
+      </div>
+
+      <div class="app-frame">
+        <div class="app-frame-bar">
+          <div class="traffic-dots">
+            <i style="background:#ef4444"></i>
+            <i style="background:#f59e0b"></i>
+            <i style="background:#10b981"></i>
+          </div>
+          <span>VC-ProdBoard — Overview Dashboard (Windows Desktop)</span>
+          <span>Click image to zoom</span>
+        </div>
+        <img src="assets/screenshots/01-overview.png" alt="VC-ProdBoard Overview Dashboard" data-zoomable />
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Module Showcase -->
+  <section id="showcase" class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Interactive Tour</div>
+        <h2>Every Workflow in One Cohesive Workspace</h2>
+        <p>Switch between real screenshots captured directly from the running VC-ProdBoard Windows application.</p>
+      </div>
+
+      <div class="showcase-tabs">
+        <button class="tab-btn active" data-tab="overview">Overview</button>
+        <button class="tab-btn" data-tab="backlog">Backlog &amp; Hierarchy</button>
+        <button class="tab-btn" data-tab="roadmaps">Roadmaps</button>
+        <button class="tab-btn" data-tab="prioritization">2x2 Matrix</button>
+        <button class="tab-btn" data-tab="insights">Customer Insights</button>
+        <button class="tab-btn" data-tab="analytics">Analytics</button>
+        <button class="tab-btn" data-tab="network">LAN / Intranet</button>
+        <button class="tab-btn" data-tab="dark">Dark Theme</button>
+      </div>
+
+      <div class="app-frame">
+        <div class="app-frame-bar">
+          <div class="traffic-dots">
+            <i style="background:#ef4444"></i>
+            <i style="background:#f59e0b"></i>
+            <i style="background:#10b981"></i>
+          </div>
+          <span id="showcase-route">VC-ProdBoard — Overview Dashboard</span>
+          <span>1440 × 900</span>
+        </div>
+        <img id="showcase-img" src="assets/screenshots/01-overview.png" alt="VC-ProdBoard Overview Dashboard" data-zoomable />
+        <div class="showcase-caption">
+          <div>
+            <h4 id="showcase-title">Executive Overview Dashboard</h4>
+            <p id="showcase-desc">Live SQLite KPIs, feature status distribution, customer sentiment charts, RICE-ranked top priorities, and recent activity feed.</p>
+          </div>
+          <span style="font-size:0.78rem;color:var(--text-muted);font-weight:600;">Click screenshot to enlarge</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product Snaps Gallery -->
+  <section id="snaps" class="section">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Product Snaps</div>
+        <h2>Built for Daily Product Leadership</h2>
+        <p>From raw customer interviews to release notes and office-wide LAN sync — every screen is backed by normalized SQLite storage.</p>
+      </div>
+
+      <div class="snaps-grid">
+        <article class="snap-card">
+          <img src="assets/screenshots/02-backlog.png" alt="VC-ProdBoard Feature Backlog & 11-Tab Detail Drawer" data-zoomable />
+          <div class="snap-body">
+            <span class="snap-tag">Backlog &amp; Hierarchy</span>
+            <h3>7 Backlog Views &amp; 11-Tab Feature Drawer</h3>
+            <p>Switch between Table, Kanban, List, Hierarchy, Grouped, Priority, and Release views with bulk actions and full insight traceability.</p>
+          </div>
+        </article>
+
+        <article class="snap-card">
+          <img src="assets/screenshots/03-roadmaps.png" alt="VC-ProdBoard Interactive Timeline Roadmap" data-zoomable />
+          <div class="snap-body">
+            <span class="snap-tag">Roadmapping</span>
+            <h3>Timeline, Now-Next-Later &amp; Presentation Mode</h3>
+            <p>Interactive Month/Quarter/Year timelines, drag-and-drop horizon boards, dependency visibility, and one-click PDF export.</p>
+          </div>
+        </article>
+
+        <article class="snap-card">
+          <img src="assets/screenshots/04-prioritization.png" alt="VC-ProdBoard Prioritization 2x2 Matrix" data-zoomable />
+          <div class="snap-body">
+            <span class="snap-tag">Prioritization Engine</span>
+            <h3>RICE, Weighted Scoring &amp; 2×2 Matrix</h3>
+            <p>Score features objectively using RICE, ICE, or custom weighted criteria, and plot quick wins vs. strategic bets on an interactive matrix.</p>
+          </div>
+        </article>
+
+        <article class="snap-card">
+          <img src="assets/screenshots/05-insights.png" alt="VC-ProdBoard Customer Insights Inbox" data-zoomable />
+          <div class="snap-body">
+            <span class="snap-tag">Customer Intelligence</span>
+            <h3>Insights Inbox &amp; Deterministic Smart Linking</h3>
+            <p>Highlight interview text to extract insights, auto-detect related features locally, and quantify customer demand by segment.</p>
+          </div>
+        </article>
+
+        <article class="snap-card">
+          <img src="assets/screenshots/06-analytics.png" alt="VC-ProdBoard Reports and Analytics" data-zoomable />
+          <div class="snap-body">
+            <span class="snap-tag">Reports &amp; Analytics</span>
+            <h3>Live Metrics, Evidence Gaps &amp; CSV/PDF Export</h3>
+            <p>5 analytical lenses — Executive, Customer Insights, Prioritization, Delivery, and Strategic OKRs — computed directly from SQLite.</p>
+          </div>
+        </article>
+
+        <article class="snap-card">
+          <img src="assets/screenshots/07-network.png" alt="VC-ProdBoard LAN Intranet Network Dashboard" data-zoomable />
+          <div class="snap-body">
+            <span class="snap-tag">LAN / Intranet</span>
+            <h3>Host &amp; Client Office Network Sync</h3>
+            <p>Turn one Windows PC into an encrypted HTTPS/WSS Host and connect teammates over your internal LAN with role-based auth.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 22 Modules / Components -->
+  <section id="components" class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Complete Ecosystem</div>
+        <h2>All 22 Integrated Product Components</h2>
+        <p>Designed as a modular SaaS-grade platform without relying on external servers or subscriptions.</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">01</div>
+          <h3>Product Portfolio &amp; Components</h3>
+          <p>Multi-product lifecycle tracking, health dashboards, vision statements, and component ownership.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">02</div>
+          <h3>Product Discovery &amp; Ideas</h3>
+          <p>Discovery Kanban, Opportunity scoring, Research Repository, and 1-click Idea-to-Feature conversion.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">03</div>
+          <h3>Insights, CRM &amp; Requests</h3>
+          <p>Customer &amp; Company directories, segment weights, duplicate request merging, and demand scoring.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">04</div>
+          <h3>Strategy, OKRs &amp; Initiatives</h3>
+          <p>Product Vision canvas, Strategic Themes, Key Results with auto-rollup, and Initiative timelines.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">05</div>
+          <h3>Releases, Tasks &amp; Dependencies</h3>
+          <p>Auto-generated Markdown release notes, Task Board &amp; Calendar, and cycle-safe SVG dependency graph.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">06</div>
+          <h3>Docs, PRD Builder &amp; Portal</h3>
+          <p>16-section structured PRD builder with autosave, plus a local Customer Portal preview with HTML export.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">07</div>
+          <h3>Automation &amp; Templates</h3>
+          <p>Deterministic duplicate detection, local rule triggers, audit history, and 5+ reusable templates.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">08</div>
+          <h3>Backup, Import/Export &amp; Ctrl+K</h3>
+          <p>Versioned JSON workspace backups, CSV/JSON import with preview, and instant global command search.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Architecture: Offline + LAN -->
+  <section id="architecture" class="section">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Architecture &amp; Security</div>
+        <h2>Standalone Offline or Encrypted Office LAN</h2>
+        <p>Switch seamlessly between solo offline work and multi-user office collaboration without changing your workflow.</p>
+      </div>
+
+      <div class="arch-grid">
+        <div class="arch-card">
+          <h3>🖥️ Windows Desktop Runtime</h3>
+          <ul class="arch-list">
+            <li>Packaged NSIS `.exe` installer with Desktop &amp; Start Menu shortcuts</li>
+            <li>Strict Electron `contextIsolation: true` &amp; `nodeIntegration: false`</li>
+            <li>SQLite (`better-sqlite3`) in WAL mode inside `AppData`</li>
+            <li>Managed local file attachments &amp; native Windows dialogs</li>
+          </ul>
+        </div>
+        <div class="arch-card">
+          <h3>🏢 LAN / Intranet Multi-User</h3>
+          <ul class="arch-list">
+            <li>Host Mode binds strictly to private RFC1918 LAN IPv4 interfaces</li>
+            <li>Encrypted HTTPS + WSS transport with local TLS fingerprint pinning</li>
+            <li>Salted `scrypt` user authentication &amp; Admin/Member/Viewer roles</li>
+            <li>Optimistic concurrency conflict detection &amp; live WSS sync</li>
+          </ul>
+        </div>
+        <div class="arch-card">
+          <h3>🔒 Privacy &amp; Offline Guarantee</h3>
+          <ul class="arch-list">
+            <li>Zero cloud hosting, zero external APIs, zero telemetry</li>
+            <li>Works 100% offline immediately after installation</li>
+            <li>Automatic WebSocket reconnect &amp; 1-click offline fallback</li>
+            <li>Removable demo workspace (*VC Analytics Platform*)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Creator & Contact Section -->
+  <section id="contact" class="section section-alt">
+    <div class="container">
+      <div class="creator-card">
+        <div>
+          <div class="eyebrow">Designed &amp; Architected By</div>
+          <h2>Venkatesh Ammireddy</h2>
+          <div class="creator-role">Creative UX Director · AI-Native UX Architect · Design Director</div>
+          <p class="creator-bio">
+            Passionate about crafting high-craft, AI-native enterprise software, design systems, and
+            human-centered product intelligence tools. Reach out for product design leadership,
+            architecture consulting, or collaboration.
+          </p>
+          <div class="creator-actions">
+            <a href="https://venkateshcreations.github.io/portfolio/" target="_blank" rel="noopener" class="btn btn-primary">
+              Visit Portfolio &amp; Contact ↗
+            </a>
+            <a href="https://github.com/venkateshcreations/VC-ProdBoard" target="_blank" rel="noopener" class="btn btn-outline">
+              View on GitHub
+            </a>
+          </div>
+        </div>
+
+        <div class="creator-meta">
+          <div class="meta-row">
+            <span class="meta-label">Portfolio &amp; Contact</span>
+            <span class="meta-val">
+              <a href="https://venkateshcreations.github.io/portfolio/" target="_blank" rel="noopener">
+                https://venkateshcreations.github.io/portfolio/
+              </a>
+            </span>
+          </div>
+          <div class="meta-row">
+            <span class="meta-label">Role</span>
+            <span class="meta-val">Creative UX Director · AI-Native UX Architect · Design Director</span>
+          </div>
+          <div class="meta-row">
+            <span class="meta-label">Application</span>
+            <span class="meta-val">VC-ProdBoard v1.0.0 for Windows (Offline + LAN)</span>
+          </div>
+          <div class="meta-row">
+            <span class="meta-label">Repository</span>
+            <span class="meta-val">
+              <a href="https://github.com/venkateshcreations/VC-ProdBoard" target="_blank" rel="noopener">
+                github.com/venkateshcreations/VC-ProdBoard
+              </a>
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© 2026 VC-ProdBoard · Designed by <strong>Venkatesh Ammireddy</strong></span>
+      <span>100% Offline-First · LAN/Intranet Ready · Windows Desktop</span>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true">
+    <div class="lightbox-inner">
+      <div class="lightbox-bar">
+        <span id="lightbox-title">Screenshot Preview</span>
+        <button id="lightbox-close" class="lightbox-close">Close (ESC)</button>
+      </div>
+      <img id="lightbox-img" src="assets/screenshots/01-overview.png" alt="Enlarged VC-ProdBoard Screenshot" />
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
